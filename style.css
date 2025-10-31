@@ -1,0 +1,122 @@
+/* ======== Tampilan Dasar ======== */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f6f8fb;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ======== Header ======== */
+header {
+    background: linear-gradient(90deg, #007BFF, #0056b3);
+    color: white;
+    padding: 25px 0 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0 0 12px 0;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ======== Navigasi ======== */
+nav {
+    margin-bottom: 8px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 500;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFD700;
+    transform: translateY(-2px);
+}
+
+/* Tambahkan ikon menggunakan pseudo-element */
+nav a::before {
+    content: "•";
+    color: #FFD700;
+    margin-right: 6px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::before {
+    opacity: 1;
+}
+
+/* ======== Konten Utama ======== */
+main {
+    max-width: 800px;
+    background: #fff;
+    margin: 40px auto 80px auto;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+main h2 {
+    color: #0056b3;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+main p {
+    font-size: 1.05rem;
+    color: #444;
+}
+
+/* ======== Footer ======== */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #222;
+    color: #fff;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.95em;
+    letter-spacing: 0.3px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+}
+
+/* ======== Responsif ======== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 0.9rem;
+    }
+
+    main {
+        margin: 20px 10px 70px 10px;
+        padding: 20px;
+    }
+
+    footer {
+        font-size: 0.85em;
+    }
+}
